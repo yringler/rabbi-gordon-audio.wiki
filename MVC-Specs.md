@@ -8,6 +8,6 @@ General lesson name (e.g. Chumash) **and/or** specific lesson name (e.g. Rambam 
 
 **Network usage**
 
-User may forbid download using mobile data if he so chooses.
-1. User must be asked before using mobile data if his preference is unknown.
+User may forbid download media using mobile data if he so chooses.
+1. User must be asked before using mobile data for media if his preference is unknown.
 1. User must be able to switch his preference at any time.
